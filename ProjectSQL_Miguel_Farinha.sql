@@ -1,4 +1,4 @@
--- Data Cleaning
+-- Data Cleaning Project
 
 SELECT *
 FROM teste_data.`layoffs (1)`;
